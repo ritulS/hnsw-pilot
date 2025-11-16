@@ -27,8 +27,8 @@ def write_fbin(path: str, X: np.ndarray):
     print(f"[write] {path}: n={n}, d={d}")
 
 def main():
-    base_path = "sift_base.fvecs"
-    query_path = "sift_query.fvecs"
+    base_path = "gist/gist_base.fvecs"
+    query_path = "gist/gist_query.fvecs"
 
     if not (os.path.exists(base_path) and os.path.exists(query_path)):
         raise FileNotFoundError("Missing .fvecs files. Place them in the same folder.")
@@ -36,8 +36,8 @@ def main():
     base = read_fvecs(base_path)
     query = read_fvecs(query_path)
 
-    write_fbin("sift_base.fbin", base)
-    write_fbin("sift_query.fbin", query)
+    write_fbin("gist/gist_base.fbin", base)
+    write_fbin("gist/gist_query.fbin", query)
     print("Conversion complete.")
 
 if __name__ == "__main__":

@@ -6,4 +6,4 @@ hnsw_bench
 extern/
 build/
 build/CMakeCache.txt
-gist_data/
+gist*

@@ -22,8 +22,8 @@
 //  numactl --cpunodebind=0 --membind=2 ./hnsw_bench --base data/sift_base.fbin --query data/sift_query.fbin --out_csv pure_dram_results.csv
 
 struct Args {
-    std::string base = "data/base.fbin"; // Path to base vectors
-    std::string query = "data/query.fbin"; // Path to query vectors
+    std::string base = "gist/gist_base.fbin"; // Path to base vectors
+    std::string query = "gist/gist_query.fbin"; // Path to query vectors
     std::string metric = "l2";
     int M = 32;                              // HNSW graph out-degree (higher = more memory & better recall)
     int efC = 200;                           // efConstruction: controls quality/cost during build
